@@ -1,0 +1,10 @@
+ultralytics
+gradio
+opencv-python
+pillow
+numpy
+torch
+torchvision
+segment-anything
+scipy
+scikit-learn

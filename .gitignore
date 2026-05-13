@@ -1,0 +1,13 @@
+venv/
+.git/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.zip
+*.rar
+*.mp4
+*.avi
+*.csv
+datasets/
+runs/
